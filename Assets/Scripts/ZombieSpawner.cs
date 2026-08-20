@@ -36,11 +36,32 @@ public class ZombieSpawner : MonoBehaviour {
 
     // 현재 웨이브에 맞춰 좀비들을 생성
     private void SpawnWave() {
+        // 현재 wave의 1.5배만큼의 좀비 소환
+        wave++;
 
+        int spawnCount = Mathf.RoundToInt(wave * 1.5f);
+
+        for(int i = 0; i < spawnCount; i++)
+        {
+            CreateZombie();
+        }
     }
 
     // 좀비를 생성하고 생성한 좀비에게 추적할 대상을 할당
     private void CreateZombie() {
+        // 종류와 위치가 랜덤으로 정해짐
+        ZombieData zombieData = zombieDatas[Random.Range(0,zombieDatas.Length)];
+        Transform spawnPoint = spawnPoints[Random.Range(0, spawnPoints.Length)];
+
+        // 소환하고 관리 리스트에 추가
+        Zombie zombie = Instantiate(zombiePrefab, spawnPoint.position, spawnPoint.rotation);
+        zombie.Setup(zombieData);
+        zombies.Add(zombie);
+
+        // 액션에는 인자를 넣을 수 없으므로 인자 없는 람다 함수를 만들고 그 안에 인자 있는 함수 실행을 담아야한다.
+        zombie.onDeath += () => zombies.Remove(zombie);
+        zombie.onDeath += () => Destroy(zombie, 10f);
+        zombie.onDeath += () => GameManager.instance.AddScore(100);
 
     }
 }
