@@ -1,0 +1,10 @@
+# Unity6-retrobook-ZombieSurvivor
+clone project of Unity6-retrobook Part 6
+ 
+# Unity Version
+6000.0.36f1
+
+# Content
+animation kinematics, massage pattern, URP rendering pass(Defered), Enum State, cinemachine, 
+scriptable object, interface, reflection, atrribution, postprocessing,
+build compiler IL2CPP, Action & Event, Lambda Expression
