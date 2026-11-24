@@ -5,6 +5,6 @@ clone project of Unity6-retrobook Part 6
 6000.0.36f1
 
 # Content
-animation kinematics, massage pattern, URP rendering pass(Defered), Enum State, cinemachine, 
-scriptable object, interface, reflection, atrribution, postprocessing,
+animation kinematics, message pattern, URP rendering pass(Defered), Enum State, cinemachine, 
+scriptable object, interface, reflection, attribution, postprocessing,
 build compiler IL2CPP, Action & Event, Lambda Expression
