@@ -13,4 +13,5 @@ build compiler IL2CPP, Action & Event, Lambda Expression
 This repository is a learning project that uses another original repository
 
 reuse is subject to origin repo "https://github.com/IJEMIN/Unity-Programming-Essence-6/tree/main"
-![license_screenshots.png](!license_screenshots.png)
+<img width="1852" height="382" alt="license_screenshots" src="https://github.com/user-attachments/assets/92cf8f1c-7c3a-49c2-a4ad-f7d36705bd05" />
+
